@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fish It Shop - Jual Beli Item Game Roblox</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-brand">
+                    <h1><i class="fas fa-fish"></i> Fish It Shop</h1>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home">Beranda</a></li>
+                    <li><a href="#products">Produk</a></li>
+                    <li><a href="#how-to-buy">Cara Beli</a></li>
+                    <li><a href="#testimonials">Testimoni</a></li>
+                </ul>
+                <div class="nav-toggle">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Dapatkan Item Eksklusif Fish It di Roblox</h1>
+                <p>Tingkatkan pengalaman gaming Anda dengan item-item terbaik untuk game Fish It. Proses cepat dan aman dengan pembayaran QRIS.</p>
+                <a href="#products" class="btn-primary">Beli Sekarang</a>
+            </div>
+            <div class="hero-image">
+                <img src="https://cdn-icons-png.flaticon.com/512/686/686589.png" alt="Fish It Game">
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products">
+        <div class="container">
+            <h2 class="section-title">Item Populer</h2>
+            <div class="products-grid" id="products-container">
+                <!-- Products will be loaded by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- How to Buy Section -->
+    <section id="how-to-buy" class="how-to-buy">
+        <div class="container">
+            <h2 class="section-title">Cara Membeli</h2>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Pilih Item</h3>
+                    <p>Pilih item yang ingin Anda beli dari katalog kami</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>Checkout</h3>
+                    <p>Masukkan username Roblox Anda dan lanjutkan ke pembayaran</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Bayar dengan QRIS</h3>
+                    <p>Scan QR code untuk melakukan pembayaran</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <h3>Terima Item</h3>
+                    <p>Item akan diterima setelah pembayaran</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <h2 class="section-title">Testimoni Pembeli</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial">
+                    <div class="testimonial-content">
+                        <p>"Prosesnya cepat banget, ga sampe 5 menit itemnya udah masuk. Recommended!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <h4>Alex</h4>
+                        <p>Pembeli Golden Fishing Rod</p>
+                    </div>
+                </div>
+                <div class="testimonial">
+                    <div class="testimonial-content">
+                        <p>"Pembayaran pakai QRIS praktis banget, ga perlu ribet transfer manual."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <h4>Sarah</h4>
+                        <p>Pembeli Rare Fish Bundle</p>
+                    </div>
+                </div>
+                <div class="testimonial">
+                    <div class="testimonial-content">
+                        <p>"Websitenya mudah dipakai, itemnya juga lengkap. Pasti beli lagi nanti."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <h4>Rizky</h4>
+                        <p>Pembeli Exclusive Bait Pack</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Fish It Shop</h3>
+                    <p>Toko terpercaya untuk item game Fish It di Roblox. Transaksi aman dan terjamin.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Kontak</h3>
+                    <p><i class="fas fa-envelope"></i> 0823-3803-0891</p>
+                    <p><i class="fas fa-envelope"></i> 0856-0669-8298</p>
+                    <p><i class="fas fa-envelope"></i> Email:fajardika27654@gmail.com</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Metode Pembayaran</h3>
+                    <div class="payment-methods">
+                        <div class="payment-method">QRIS</div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Fish It Shop. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Product Modal -->
+    <div id="product-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <img id="modal-img" src="" alt="Product Image">
+                </div>
+                <div class="modal-details">
+                    <h2 id="modal-title"></h2>
+                    <p id="modal-description"></p>
+                    <div class="price" id="modal-price"></div>
+                    <div class="form-group">
+                        <label for="username">Username Roblox:</label>
+                        <input type="text" id="username" placeholder="Masukkan username Roblox Anda">
+                    </div>
+                    <button id="buy-now" class="btn-primary">Beli Sekarang</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- QRIS Payment Modal -->
+    <div id="qris-modal" class="modal">
+        <div class="modal-content payment-modal">
+            <span class="close-modal">&times;</span>
+            <div class="modal-body">
+                <h2>Pembayaran QRIS</h2>
+                <div class="qris-container">
+                    <div class="qris-code">
+                        <!-- QR Code Placeholder -->
+                        <div class="qris-placeholder">
+                            <img src="qris jz.jpg" width="250" height="300">
+                           
+                        </div>
+                    </div>
+                    <div class="payment-details">
+                        <h3>Detail Pembayaran</h3>
+                        <p id="payment-item"></p>
+                        <p id="payment-amount"></p>
+                        <p id="payment-username"></p>
+                        <div class="payment-instruction">
+                            <h4>Instruksi Pembayaran:</h4>
+                            <ol>
+                                <li>Buka aplikasi e-wallet atau mobile banking Anda</li>
+                                <li>Pilih fitur scan QRIS</li>
+                                <li>Arahkan kamera ke QR code di samping</li>
+                                <li>Konfirmasi pembayaran</li>
+                            </ol>
+                        </div>
+                        <button id="confirm-payment" class="btn-primary">Saya Sudah Bayar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Loading Spinner -->
+    <div id="loading" class="loading">
+        <div class="spinner"></div>
+        <p>Memproses pembayaran...</p>
+    </div>
+
+    <!-- Success Message -->
+    <div id="success-message" class="success-message">
+        <div class="success-content">
+            <i class="fas fa-check-circle"></i>
+            <h3>Pembayaran Berhasil!</h3>
+            <p>Item akan diterima setelah pembayaran.</p>
+            <button id="close-success" class="btn-primary">Tutup</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
